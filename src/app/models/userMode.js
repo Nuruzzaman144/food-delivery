@@ -1,0 +1,16 @@
+import mongoose, { mongo } from "mongoose";
+
+
+const userModel=new mongoose.Schema({
+    name:String,
+    email:String,
+    password:String,
+    c_password:String,
+    city:String,
+    address:String,
+    mobile:String
+
+})
+
+
+export const userSchema=mongoose.models.users || mongoose.model("users",userModel)
